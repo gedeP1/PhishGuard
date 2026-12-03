@@ -2,10 +2,16 @@
 
 Sistema acadêmico de apoio à identificação de sites potencialmente fraudulentos usando Machine Learning.
 
+## Integrantes
+
+- Gedeão Lins Fernandes
+- Verônica
+
 ## Acesso ao projeto
 
 - **Aplicativo publicado:** https://phishguard-uk6ncqowgwfqhrbxmcfhtm.streamlit.app/
 - **Notebook Google Colab:** https://colab.research.google.com/drive/1sdadQXu5FFkkP8p9TxcY7Gw00kjbP37M?usp=sharing
+- **Vídeo demonstrativo:** https://drive.google.com/file/d/1x7cyzT5SH5991j4X6mliJyXpvbWkdESH/view?usp=sharing
 - **Canvas do projeto:** [CANVAS.md](CANVAS.md)
 
 ## Objetivo
@@ -67,10 +73,6 @@ PhishGuard/
 └── CANVAS.md
 ```
 
-## Autor
+## Autorias
 
-Gedeão Lins Fernandes — projeto acadêmico de Machine Learning.
-
-## Vídeo demonstrativo
-
-O link do vídeo será acrescentado após a gravação da demonstração em tela.
+Projeto acadêmico desenvolvido por Gedeão Lins Fernandes e Verônica.
