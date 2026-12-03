@@ -2,6 +2,12 @@
 
 Sistema acadêmico de apoio à identificação de sites potencialmente fraudulentos usando Machine Learning.
 
+## Acesso ao projeto
+
+- **Aplicativo publicado:** https://phishguard-uk6ncqowgwfqhrbxmcfhtm.streamlit.app/
+- **Notebook Google Colab:** https://colab.research.google.com/drive/1sdadQXu5FFkkP8p9TxcY7Gw00kjbP37M?usp=sharing
+- **Canvas do projeto:** [CANVAS.md](CANVAS.md)
+
 ## Objetivo
 
 Treinar um classificador para reconhecer padrões associados a sites de phishing a partir de características estruturadas de páginas web.
@@ -49,7 +55,7 @@ O aplicativo atual recebe as 30 características da base por meio de um formulá
 
 O resultado do modelo não é garantia de segurança. Não use este protótipo como única proteção para acessar sites ou inserir dados pessoais.
 
-## Estrutura esperada
+## Estrutura
 
 ```
 PhishGuard/
@@ -64,3 +70,7 @@ PhishGuard/
 ## Autor
 
 Gedeão Lins Fernandes — projeto acadêmico de Machine Learning.
+
+## Vídeo demonstrativo
+
+O link do vídeo será acrescentado após a gravação da demonstração em tela.
